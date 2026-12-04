@@ -1,4 +1,4 @@
-# Gemini RAG Customer Support Chatbot (Flask)
+# AI-Customer-Support-Chatbot (Flask)
 
 A Flask web app for the LangChain RAG customer-support assistant. It uses Gemini embeddings, a FAISS vector store, and Gemini chat model responses.
 
