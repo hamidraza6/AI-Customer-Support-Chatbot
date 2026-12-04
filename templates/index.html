@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Gemini Customer Support</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+  <main class="app-shell">
+    <header class="topbar">
+      <div class="brand-mark">AI</div>
+      <div>
+        <h1>Customer Support</h1>
+        <p><span class="online-dot"></span> Gemini AI Assistant · Online</p>
+      </div>
+    </header>
+
+    <section class="chat-area" id="chatArea" aria-live="polite">
+      <div class="message assistant">
+        <div class="avatar">AI</div>
+        <div class="bubble">
+          Hello! I’m your customer support assistant. Ask me about returns,
+          shipping, cancellations, support hours, or payment methods.
+        </div>
+      </div>
+    </section>
+
+    <form id="chatForm" class="composer">
+      <input id="messageInput" type="text" placeholder="Type your question..." autocomplete="off" required>
+      <button id="sendButton" type="submit">Send <span>➤</span></button>
+    </form>
+    <p class="footnote">Answers are generated from the configured customer support knowledge base.</p>
+  </main>
+  <script src="{{ url_for('static', filename='app.js') }}"></script>
+</body>
+</html>

@@ -1,0 +1,10 @@
+.env
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+customer_support_faiss/
+.DS_Store
+grok_logs.csv
+.vscode/
